@@ -80,6 +80,15 @@
         overflow: hidden;
         pointer-events: none;
       }
+      .large-img {
+        object-position: center 50% !important;
+        height: 370px !important;
+      }
+      @media screen and (max-width: 400px) {
+        .large-img {
+          object-position: center 100% !important;
+        }
+      }
       .bg-grid {
         position: absolute;
         inset: -40px;
@@ -804,6 +813,7 @@
               data-initials="EN TEAM"
               alt="Ingliz tili jamoasi"
               loading="lazy"
+              class="large-img"
             />
           </div>
           <h3>Ingliz tili ustozlari jamoasi</h3>
